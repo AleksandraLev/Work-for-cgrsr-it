@@ -1,0 +1,11 @@
+{
+  "name": "NetworkMessages",
+  "rootNamespace": "NetworkMessages",
+  "references": [
+    "Mirror",
+    "Mirror.Transports",
+    "VContainer",
+    "VContainer.Unity"
+  ],
+  "autoReferenced": true
+}
